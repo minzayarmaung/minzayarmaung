@@ -1,173 +1,207 @@
-<!-- ========================================= -->
-<!--               Animated Header            -->
-<!-- ========================================= -->
+
+<!-- ===================== HEADER ===================== -->
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Hi+there!+I'm+Min+Zayar+Maung+👋;Backend+Software+Engineer;Java+•+Spring+Boot+•+Angular;React+•+Next.js+•+C%23+•+Python;Building+Fintech+Solutions;Always+Learning+Something+New+🚀"/>
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=900&lines=Fintech+Software+Engineer;Java+%26+Spring+Boot+Developer;Apache+Fineract+%7C+Mifos+X;Building+Enterprise+Microfinance+Solutions"
+    alt="Typing introduction"
+  />
 </p>
 
-<table width="100%">
-<tr>
+<h1 align="center">Hi, I'm Min Zayar Maung 👋</h1>
 
-<td width="45%" align="center" valign="top">
+<h3 align="center">
+  Fintech Software Engineer | Backend Engineering | Microfinance Systems
+</h3>
 
+<p align="center">
+  <a href="https://linkedin.com/in/minzayarmaung">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:minzayarmaung.dev2002@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=minzayarmaung&style=for-the-badge&color=0EA5E9" alt="Profile views"/>
+</p>
 
-<!-- <img
-src="https://github.com/user-attachments/assets/c2ed22de-d7d0-406f-8229-689ff2fc4b66"
-width="100%"
-alt="Profile GIF"
-/>
+---
 
-<br> -->
+## 👨‍💻 About Me
 
-<img
-width="200"
-src="https://github.com/user-attachments/assets/8304f704-891c-491c-9d98-ace3fd3c8097"
-alt="Me as a Cat"
-/>
+I'm a **Fintech Software Engineer** specializing in backend development and enterprise financial applications, with hands-on experience in **microfinance systems powered by Apache Fineract (Mifos X)**.
+
+My primary focus is building and maintaining reliable backend services using **Java, Spring Boot, PostgreSQL, and Liquibase**. I also have experience across enterprise HRMS/LMS platforms, vessel management systems, and community-driven software projects.
+
+I enjoy solving complex business problems, designing maintainable systems, collaborating with engineering teams, and helping junior developers grow.
+
+- 🏦 **Domain:** Fintech, Microfinance & Enterprise Financial Systems
+- ☕ **Primary Stack:** Java, Spring Boot, PostgreSQL
+- 🔧 **Platform:** Apache Fineract / Mifos X
+- 🗄️ **Database Management:** SQL, Liquibase & Database Migrations
+- 👨‍🏫 **Engineering:** Technical Mentoring, Code Reviews & Team Collaboration
+
+---
+
+## 💼 Professional Experience
+
+| Organization | Role | Focus |
+|---|---|---|
+| **Modus Operandi** | Full Stack Engineer (Backend-focused) | Fintech & Microfinance |
+| **One Project One Month (OPOM)** | Developer Lead | Community-driven Projects |
+| **ACE Japan** | Software Engineer | Vessel Management Systems |
+| **Myanmar Information Technology (MIT)** | Software Engineer | HRMS & LMS |
+| **2C2P (Thailand)** | Software Engineering Intern | Software Development |
+
+### 🚀 Professional Highlights
+
+- Developed and maintained backend functionality for enterprise microfinance applications using Java and Spring Boot.
+- Worked with Apache Fineract / Mifos X and managed database migrations using Liquibase.
+- Contributed to enterprise HRMS solutions adopted by multiple organizations, including banks, serving thousands of users.
+- Participated in end-to-end software development, from initial implementation to deployment.
+- Led community-focused software development projects and mentored junior developers.
+
+---
+
+## 🎯 Current Engineering Focus
+
+- 🏦 Fintech & Microfinance Systems — Apache Fineract / Mifos X
+- ☕ Enterprise Backend Development — Java & Spring Boot
+- 🗄️ Database Engineering — PostgreSQL, SQL & Liquibase
+- 🏗️ Software Architecture & Maintainable Systems
+- ☁️ Cloud Infrastructure & Deployment — AWS, Azure & Docker
+- 👨‍🏫 Code Reviews, Technical Mentoring & Engineering Practices
+
+---
+
+## 🛠️ Technical Skills
+
+### ☕ Backend Development
 
 <p>
-<b>Curious enough to check out my GitHub? 😼 </b><br>
-Welcome! Feel free to explore my projects and experiments.
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
 
-<a href="https://linkedin.com/in/minzayarmaung">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+### 🏦 Fintech & Platforms
 
-<a href="mailto:minzayarmaung.dev2002@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p>
+  <img src="https://img.shields.io/badge/Apache_Fineract-Microfinance-006B8F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Mifos_X-Financial_Services-169B62?style=for-the-badge"/>
+</p>
 
-<br>
-<img src="https://komarev.com/ghpvc/?username=minzayarmaung&style=for-the-badge&color=0891b2"/>
+### 🌐 Frontend Development
 
-<!-- <img
-src="https://github.com/user-attachments/assets/c2ed22de-d7d0-406f-8229-689ff2fc4b66"
-width="100%"
-alt="Profile GIF"
-/> -->
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</p>
 
-<!-- <img width="299" height="2" alt="line-neon" src="https://github.com/user-attachments/assets/e060949f-c639-4fdd-a680-8cf2382cbe1e" /> -->
-<!-- <img width="442" height="446" alt="rick-roll-rick-astley" src="https://github.com/user-attachments/assets/339aea3b-d8ab-4d95-8789-ccffe102b111" /> -->
+### 🗄️ Databases & Data Management
 
-<!-- <b> Me when I code</b>
-<img width="200" height="200" alt="happy" src="https://github.com/user-attachments/assets/30cf9f5c-bca1-441f-9017-71766042d1a7" /> -->
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge"/>
+</p>
 
-</td>
+### ☁️ Cloud & DevOps
 
+<p>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+</p>
 
-<td width="55%" valign="top">
+### 🧰 Development Tools
 
-# 👨‍💻 About Me
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SourceTree-0052CC?style=for-the-badge&logo=sourcetree&logoColor=white"/>
+</p>
 
-Backend Software Engineer passionate about building **scalable enterprise applications**, **fintech platforms**, and **modern web solutions**.
+### 🤝 Engineering Practices
 
-I enjoy solving real-world business problems using clean architecture, maintainable code, and modern development practices.
-
-### 💼 Experience
-
-🏦 **Software Engineer (Fintech Developer)**  
-**Modus Operandi**
-
-🚀 **Product Owner & Backend Lead**  
-**One Project One Month**
-
-🇯🇵 **Former Mid-Level Software Engineer**  
-**ACE Japan**
-
-💼 **Former Software Engineer**  
-**Myanmar Information Technology (MIT)**
-
-💳 **Software Engineering Intern**  
-**2C2P (Thailand)**
-
----
-
-### 🚀 Current Focus
-
-- 🎮 Indie Pixel Game Development
-- ☕ Enterprise Java Applications
-- 🏦 Fintech & Loan Management Systems
-- ⚡ Angular & Modern Frontend Development
-- ☁️ Cloud, Docker & DevOps
+- Agile / Scrum Development
+- REST API Design & Integration
+- Database Schema Management & Migrations
+- Code Reviews & Technical Mentoring
+- Software Maintenance & Troubleshooting
+- Cross-functional Team Collaboration
 
 ---
 
-### 📌 Quick Highlights
+## 📊 GitHub Statistics
 
-✔ 3+ Years of Software Development
+<p align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=minzayarmaung&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub statistics"
+  />
+  <img
+    height="170"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=minzayarmaung&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
 
-✔ Backend-focused with Full Stack experience
-
-✔ Passionate about Clean Architecture
-
-✔ Always learning new technologies
-
-</td>
-
-</tr>
-</table>
-
----
-
-# 📊 GitHub Activity
-
-<table width="100%">
-<tr>
-
-<td width="50%">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=minzayarmaung&theme=tokyo-night"/>
-</td>
-
-<td width="50%">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=minzayarmaung&theme=tokyonight&hide_border=true"/>
-</td>
-
-
-</tr>
-</table>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=minzayarmaung&theme=tokyo-night&hide_border=true"
+    alt="GitHub contribution activity graph"
+    width="100%"
+  />
+</p>
 
 ---
 
-# 💻 Tech Stack
+## 🐱 A Little About Me
 
-### ☕ Backend
+<p align="center">
+  <img
+    width="180"
+    src="https://github.com/user-attachments/assets/8304f704-891c-491c-9d98-ace3fd3c8097"
+    alt="My cat avatar"
+  />
+</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+<p align="center">
+  Beyond software engineering, I'm curious about technology, astronomy, and exploring new ideas.
+  <br/>
+  Always learning, always building. 🚀
+</p>
 
-### 🌐 Frontend
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### 🗄 Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-
-### ☁️ DevOps & Cloud
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-
-### 🛠 Tools
-
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-
-
-## My Contribution Graph
-
-<!-- [game-name] -->
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/[game-name]-contribution-graph.svg">
-    <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/[game-name]-contribution-graph.svg">
-</picture>
 ---
+
+## 👾 Contribution Graph
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman contribution graph"
+      src="https://raw.githubusercontent.com/minzayarmaung/minzayarmaung/output/pacman-contribution-graph.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <i>Thanks for stopping by. Feel free to explore my repositories and projects!</i>
+</p>
